@@ -62,16 +62,6 @@ This script walks through all three problems, showing the **failure** scenario f
 | POST | `/test/documents/reset` | Reset documents DB |
 | POST | `/test/webhooks/reset` | Clear processed webhook log |
 
----
-
-## Required Header
-Every API response includes:
-```
-X-Student-ID: YOUR-STUDENT-ID
-```
-Implemented as FastAPI middleware in `app/main.py`.
-
----
 
 ## Project Structure
 ```
